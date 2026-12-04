@@ -13,6 +13,12 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 
 My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models (VLM), and LLM truthfulness and interpretability.
 
+## Personal Details
+
+- Name: Junteng Liu
+- Current position: First-year PhD candidate at HKUST NLP Group
+- Affiliation: Hong Kong University of Science and Technology; HKUST NLP Group
+
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present)
